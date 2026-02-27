@@ -1,0 +1,1 @@
+console.log("MealMind loaded");
